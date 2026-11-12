@@ -1,0 +1,1914 @@
+{
+ "generated_at": "2027-01-01 21:20 IST",
+ "as_of": "2027-01-01",
+ "min_turnover_cr": 5,
+ "gainers": [
+  {
+   "symbol": "FISCHER",
+   "close": 22.44,
+   "prev_close": 18.72,
+   "chg_pct": 19.87,
+   "turnover_cr": 116.0
+  },
+  {
+   "symbol": "HIRECT",
+   "close": 656.65,
+   "prev_close": 550.15,
+   "chg_pct": 19.36,
+   "turnover_cr": 349.0
+  },
+  {
+   "symbol": "UJINPHARMA",
+   "close": 220.0,
+   "prev_close": 190.45,
+   "chg_pct": 15.52,
+   "turnover_cr": 1827.7
+  },
+  {
+   "symbol": "KALAMANDIR",
+   "close": 100.03,
+   "prev_close": 86.78,
+   "chg_pct": 15.27,
+   "turnover_cr": 393.9
+  },
+  {
+   "symbol": "JPOLYINVST",
+   "close": 1202.1,
+   "prev_close": 1051.1,
+   "chg_pct": 14.37,
+   "turnover_cr": 8.1
+  },
+  {
+   "symbol": "ADROITIND",
+   "close": 172.44,
+   "prev_close": 152.75,
+   "chg_pct": 12.89,
+   "turnover_cr": 228.9
+  },
+  {
+   "symbol": "ASTEC",
+   "close": 489.0,
+   "prev_close": 434.4,
+   "chg_pct": 12.57,
+   "turnover_cr": 15.6
+  },
+  {
+   "symbol": "GNA",
+   "close": 539.85,
+   "prev_close": 482.25,
+   "chg_pct": 11.94,
+   "turnover_cr": 164.9
+  },
+  {
+   "symbol": "WAAREERTL",
+   "close": 608.55,
+   "prev_close": 545.05,
+   "chg_pct": 11.65,
+   "turnover_cr": 1011.8
+  },
+  {
+   "symbol": "BAJEL",
+   "close": 140.38,
+   "prev_close": 126.26,
+   "chg_pct": 11.18,
+   "turnover_cr": 880.1
+  },
+  {
+   "symbol": "ACEVECTOR",
+   "close": 18.48,
+   "prev_close": 16.64,
+   "chg_pct": 11.06,
+   "turnover_cr": 58.4
+  },
+  {
+   "symbol": "ASIANENE",
+   "close": 285.65,
+   "prev_close": 258.15,
+   "chg_pct": 10.65,
+   "turnover_cr": 24.9
+  },
+  {
+   "symbol": "KARAMTARA",
+   "close": 385.9,
+   "prev_close": 351.15,
+   "chg_pct": 9.9,
+   "turnover_cr": 55.4
+  },
+  {
+   "symbol": "STARCEMENT",
+   "close": 160.89,
+   "prev_close": 146.57,
+   "chg_pct": 9.77,
+   "turnover_cr": 676.2
+  },
+  {
+   "symbol": "INTERARCH",
+   "close": 284.5,
+   "prev_close": 260.05,
+   "chg_pct": 9.4,
+   "turnover_cr": 20.6
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "AONESTEELS",
+   "close": 322.45,
+   "prev_close": 403.05,
+   "chg_pct": -20.0,
+   "turnover_cr": 121.2
+  },
+  {
+   "symbol": "SBC",
+   "close": 47.06,
+   "prev_close": 58.82,
+   "chg_pct": -19.99,
+   "turnover_cr": 67.8
+  },
+  {
+   "symbol": "TECHNOCRAF",
+   "close": 336.8,
+   "prev_close": 420.95,
+   "chg_pct": -19.99,
+   "turnover_cr": 37.2
+  },
+  {
+   "symbol": "TFCILTD",
+   "close": 89.91,
+   "prev_close": 99.9,
+   "chg_pct": -10.0,
+   "turnover_cr": 24.2
+  },
+  {
+   "symbol": "BLSPOLY",
+   "close": 202.37,
+   "prev_close": 224.85,
+   "chg_pct": -10.0,
+   "turnover_cr": 30.3
+  },
+  {
+   "symbol": "SHALPAINTS",
+   "close": 103.75,
+   "prev_close": 115.27,
+   "chg_pct": -9.99,
+   "turnover_cr": 82.5
+  },
+  {
+   "symbol": "DELHIVERY",
+   "close": 430.15,
+   "prev_close": 464.0,
+   "chg_pct": -7.3,
+   "turnover_cr": 414.4
+  },
+  {
+   "symbol": "SWIGGY",
+   "close": 188.13,
+   "prev_close": 202.0,
+   "chg_pct": -6.87,
+   "turnover_cr": 1249.8
+  },
+  {
+   "symbol": "HEGAM",
+   "close": 309.9,
+   "prev_close": 331.45,
+   "chg_pct": -6.5,
+   "turnover_cr": 81.1
+  },
+  {
+   "symbol": "KMEW",
+   "close": 674.35,
+   "prev_close": 720.35,
+   "chg_pct": -6.39,
+   "turnover_cr": 49.0
+  },
+  {
+   "symbol": "SHADOWFAX",
+   "close": 313.85,
+   "prev_close": 333.95,
+   "chg_pct": -6.02,
+   "turnover_cr": 225.1
+  },
+  {
+   "symbol": "GOODLUCK",
+   "close": 442.05,
+   "prev_close": 469.45,
+   "chg_pct": -5.84,
+   "turnover_cr": 22.8
+  },
+  {
+   "symbol": "SHUKRAMED",
+   "close": 95.21,
+   "prev_close": 100.98,
+   "chg_pct": -5.71,
+   "turnover_cr": 125.8
+  },
+  {
+   "symbol": "RATNAMANI",
+   "close": 2026.7,
+   "prev_close": 2134.9,
+   "chg_pct": -5.07,
+   "turnover_cr": 7.0
+  },
+  {
+   "symbol": "GYFTR",
+   "close": 189.03,
+   "prev_close": 199.05,
+   "chg_pct": -5.03,
+   "turnover_cr": 6.3
+  }
+ ],
+ "active": [
+  {
+   "symbol": "CUPID",
+   "close": 210.21,
+   "prev_close": 198.15,
+   "chg_pct": 6.09,
+   "turnover_cr": 4149.4
+  },
+  {
+   "symbol": "UJINPHARMA",
+   "close": 220.0,
+   "prev_close": 190.45,
+   "chg_pct": 15.52,
+   "turnover_cr": 1827.7
+  },
+  {
+   "symbol": "PATANJALI",
+   "close": 271.0,
+   "prev_close": 254.0,
+   "chg_pct": 6.69,
+   "turnover_cr": 1404.1
+  },
+  {
+   "symbol": "SWIGGY",
+   "close": 188.13,
+   "prev_close": 202.0,
+   "chg_pct": -6.87,
+   "turnover_cr": 1249.8
+  },
+  {
+   "symbol": "LIQUIDBEES",
+   "close": 1000.0,
+   "prev_close": 1000.0,
+   "chg_pct": 0.0,
+   "turnover_cr": 1133.2
+  },
+  {
+   "symbol": "JSLL",
+   "close": 286.25,
+   "prev_close": 261.75,
+   "chg_pct": 9.36,
+   "turnover_cr": 1088.8
+  },
+  {
+   "symbol": "EICHERMOT",
+   "close": 8846.0,
+   "prev_close": 8485.5,
+   "chg_pct": 4.25,
+   "turnover_cr": 1050.6
+  },
+  {
+   "symbol": "WAAREERTL",
+   "close": 608.55,
+   "prev_close": 545.05,
+   "chg_pct": 11.65,
+   "turnover_cr": 1011.8
+  },
+  {
+   "symbol": "MCX",
+   "close": 4023.0,
+   "prev_close": 3908.5,
+   "chg_pct": 2.93,
+   "turnover_cr": 959.8
+  },
+  {
+   "symbol": "BSE",
+   "close": 4170.0,
+   "prev_close": 4149.9,
+   "chg_pct": 0.48,
+   "turnover_cr": 951.6
+  },
+  {
+   "symbol": "MEESHO",
+   "close": 289.15,
+   "prev_close": 277.95,
+   "chg_pct": 4.03,
+   "turnover_cr": 908.2
+  },
+  {
+   "symbol": "BAJEL",
+   "close": 140.38,
+   "prev_close": 126.26,
+   "chg_pct": 11.18,
+   "turnover_cr": 880.1
+  },
+  {
+   "symbol": "ICICIBANK",
+   "close": 1627.4,
+   "prev_close": 1623.8,
+   "chg_pct": 0.22,
+   "turnover_cr": 820.0
+  },
+  {
+   "symbol": "RELIANCE",
+   "close": 1230.7,
+   "prev_close": 1231.0,
+   "chg_pct": -0.02,
+   "turnover_cr": 756.1
+  },
+  {
+   "symbol": "STARCEMENT",
+   "close": 160.89,
+   "prev_close": 146.57,
+   "chg_pct": 9.77,
+   "turnover_cr": 676.2
+  }
+ ],
+ "breadth": {
+  "advances": 1810,
+  "declines": 995,
+  "unchanged": 29
+ },
+ "history_days": 232,
+ "highs": [
+  {
+   "symbol": "UJINPHARMA",
+   "close": 220.0,
+   "chg_pct": 15.52,
+   "turnover_cr": 1827.7
+  },
+  {
+   "symbol": "EICHERMOT",
+   "close": 8846.0,
+   "chg_pct": 4.25,
+   "turnover_cr": 1050.6
+  },
+  {
+   "symbol": "MEESHO",
+   "close": 289.15,
+   "chg_pct": 4.03,
+   "turnover_cr": 908.2
+  },
+  {
+   "symbol": "FORCEMOT",
+   "close": 28100.0,
+   "chg_pct": 3.31,
+   "turnover_cr": 591.0
+  },
+  {
+   "symbol": "ETERNAL",
+   "close": 417.95,
+   "chg_pct": 0.23,
+   "turnover_cr": 576.8
+  },
+  {
+   "symbol": "ANJALILAB",
+   "close": 865.95,
+   "chg_pct": 5.35,
+   "turnover_cr": 476.2
+  },
+  {
+   "symbol": "CARLINDIA",
+   "close": 517.55,
+   "chg_pct": 1.23,
+   "turnover_cr": 429.1
+  },
+  {
+   "symbol": "BEML",
+   "close": 2528.5,
+   "chg_pct": 6.15,
+   "turnover_cr": 356.5
+  },
+  {
+   "symbol": "URBANCO",
+   "close": 212.62,
+   "chg_pct": 4.04,
+   "turnover_cr": 327.8
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "close": 1390.0,
+   "chg_pct": 2.81,
+   "turnover_cr": 182.9
+  },
+  {
+   "symbol": "TMCINDIA",
+   "close": 783.15,
+   "chg_pct": -0.64,
+   "turnover_cr": 163.8
+  },
+  {
+   "symbol": "PPLPHARMA",
+   "close": 277.05,
+   "chg_pct": 2.45,
+   "turnover_cr": 135.3
+  },
+  {
+   "symbol": "INTEGRIS",
+   "close": 602.75,
+   "chg_pct": 6.24,
+   "turnover_cr": 125.2
+  },
+  {
+   "symbol": "RKFORGE",
+   "close": 939.15,
+   "chg_pct": 2.62,
+   "turnover_cr": 123.7
+  },
+  {
+   "symbol": "IVALUE",
+   "close": 352.2,
+   "chg_pct": 4.53,
+   "turnover_cr": 112.7
+  }
+ ],
+ "lows": [
+  {
+   "symbol": "KAYNES",
+   "close": 2363.0,
+   "chg_pct": 2.25,
+   "turnover_cr": 212.1
+  },
+  {
+   "symbol": "JUBLFOOD",
+   "close": 394.6,
+   "chg_pct": -2.46,
+   "turnover_cr": 164.9
+  },
+  {
+   "symbol": "HUBTOWN",
+   "close": 123.11,
+   "chg_pct": 1.47,
+   "turnover_cr": 146.0
+  },
+  {
+   "symbol": "AONESTEELS",
+   "close": 322.45,
+   "chg_pct": -20.0,
+   "turnover_cr": 121.2
+  },
+  {
+   "symbol": "CONCOR",
+   "close": 387.0,
+   "chg_pct": -1.28,
+   "turnover_cr": 80.0
+  },
+  {
+   "symbol": "SDE",
+   "close": 94.19,
+   "chg_pct": -0.84,
+   "turnover_cr": 59.8
+  },
+  {
+   "symbol": "VAIBHAVGBL",
+   "close": 150.91,
+   "chg_pct": 4.93,
+   "turnover_cr": 53.5
+  },
+  {
+   "symbol": "ASTRAL",
+   "close": 1087.6,
+   "chg_pct": -1.57,
+   "turnover_cr": 53.4
+  },
+  {
+   "symbol": "BLSPOLY",
+   "close": 202.37,
+   "chg_pct": -10.0,
+   "turnover_cr": 30.3
+  },
+  {
+   "symbol": "SBICARD",
+   "close": 519.0,
+   "chg_pct": -0.57,
+   "turnover_cr": 25.2
+  },
+  {
+   "symbol": "MARSONS",
+   "close": 89.57,
+   "chg_pct": -0.94,
+   "turnover_cr": 25.2
+  },
+  {
+   "symbol": "HDBFS",
+   "close": 476.15,
+   "chg_pct": 0.0,
+   "turnover_cr": 20.6
+  },
+  {
+   "symbol": "MCLOUD",
+   "close": 14.99,
+   "chg_pct": -4.52,
+   "turnover_cr": 18.5
+  },
+  {
+   "symbol": "ORIENTCABL",
+   "close": 325.5,
+   "chg_pct": 1.75,
+   "turnover_cr": 16.5
+  },
+  {
+   "symbol": "LUMINO",
+   "close": 82.2,
+   "chg_pct": 2.0,
+   "turnover_cr": 15.9
+  }
+ ],
+ "filings": [
+  {
+   "symbol": "TERASOFT",
+   "company": "Tera Software Limited",
+   "category": "Amendment to AOA/MOA",
+   "subject": "Tera Software Limited has informed the Exchange regarding the Amendment to AOA/MOA of the company.",
+   "announced_at": "2027-01-01T21:05:04",
+   "attachment": "https://nsearchives.nseindia.in/corporate/TERASOFT_01012027210448_IntimationAlterationOfMoAandAoAcin.pdf"
+  },
+  {
+   "symbol": "INDIGOPNTS",
+   "company": "Indigo Paints Limited",
+   "category": "Resignation of Director/KMP/SMP",
+   "subject": "Indigo Paints Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+   "announced_at": "2027-01-01T20:46:49",
+   "attachment": "https://nsearchives.nseindia.in/corporate/INDIGOPNTS_ROID_106703_KMP_Doc.zip"
+  },
+  {
+   "symbol": "PCJEWELLER",
+   "company": "PC Jeweller Limited",
+   "category": "Disclosure of material issue",
+   "subject": "PC Jeweller Limited has informed regarding Outcome of the meeting of QIP Committee regarding closure of the Issue, Issue Price etc.",
+   "announced_at": "2027-01-01T20:46:33",
+   "attachment": "https://nsearchives.nseindia.in/corporate/PCJEWELLER_01012027204622_QIPCommitteeOutcome.pdf"
+  },
+  {
+   "symbol": "SBIN",
+   "company": "State Bank of India",
+   "category": "Action(s) initiated or orders passed",
+   "subject": "State Bank Of India has informed the Exchange about Action(s) initiated or orders passed",
+   "announced_at": "2027-01-01T20:37:22",
+   "attachment": "https://nsearchives.nseindia.in/corporate/SBIN1_01012027203506_BSE_NSE_01012027_dsc.pdf"
+  },
+  {
+   "symbol": "HINDOILEXP",
+   "company": "Hindustan Oil Exploration Company Limited",
+   "category": "Updates",
+   "subject": "Hindustan Oil Exploration Company Limited has informed the Exchange regarding 'Intimation regarding change in the place of maintenance of books of accounts, other relevant books & papers and financial statements of the Company'.",
+   "announced_at": "2027-01-01T20:04:55",
+   "attachment": "https://nsearchives.nseindia.in/corporate/HINDOILEXPCS_01012027200431_Stock_Exchange_Intimation_signed.pdf"
+  },
+  {
+   "symbol": "BUILDPRO",
+   "company": "Shankara Buildpro Limited",
+   "category": "Press Release",
+   "subject": "Shankara Buildpro Limited has informed the Exchange regarding a press release dated January 01, 2027, titled \"SHANKARA BUILDPRO REPORTS Q3FY27 VOLUMES OF 2.76 LAKH TONNES, UP 6% YOY;9MFY27 VOLUMES GROW 14% YOY TO 8.29 LAKH TONNES\".",
+   "announced_at": "2027-01-01T20:03:47",
+   "attachment": "https://nsearchives.nseindia.in/corporate/BUILDPRO_01012027200339_Letter1_merged.pdf"
+  },
+  {
+   "symbol": "KAJARIACER",
+   "company": "Kajaria Ceramics Limited",
+   "category": "General Updates",
+   "subject": "Kajaria Ceramics Limited has informed the Exchange about General Updates",
+   "announced_at": "2027-01-01T19:55:34",
+   "attachment": "https://nsearchives.nseindia.in/corporate/KAJARIACER_01012027195241_Disclosure_for_change_in_name_of_RTA.pdf"
+  },
+  {
+   "symbol": "PNBGILTS",
+   "company": "PNB Gilts Limited",
+   "category": "General Updates",
+   "subject": "PNB GILTS LTD. has informed the Exchange about General Updates",
+   "announced_at": "2027-01-01T19:38:04",
+   "attachment": "https://nsearchives.nseindia.in/corporate/PNBGILTS_01012027193709_Stx01012027.pdf"
+  },
+  {
+   "symbol": "HEGAM",
+   "company": "HEG Advanced Materials Limited",
+   "category": "General Updates",
+   "subject": "HEG Advanced Materials Limited has informed the Exchange about change in name of Registrar and Share Transfer Agent of the Company.",
+   "announced_at": "2027-01-01T19:37:26",
+   "attachment": "https://nsearchives.nseindia.in/corporate/HEGAM_01012027193447_STEX_RTA_NameChange_01012027f.pdf"
+  },
+  {
+   "symbol": "IIFLCAPS",
+   "company": "IIFL Capital Services Limited",
+   "category": "Allotment of Securities",
+   "subject": "IIFL Capital Services Limited has informed the Exchange regarding allotment of 155220 securities pursuant to ESOP/ESPS at its meeting held on January 01, 2027",
+   "announced_at": "2027-01-01T19:35:54",
+   "attachment": "https://nsearchives.nseindia.in/corporate/IIFLSEC_01012027193432_SEIntimation.pdf"
+  },
+  {
+   "symbol": "PNB",
+   "company": "Punjab National Bank",
+   "category": "General Updates",
+   "subject": "Punjab National Bank has informed the Exchange about Provisional Figures",
+   "announced_at": "2027-01-01T19:30:51",
+   "attachment": "https://nsearchives.nseindia.in/corporate/pnb2_01012027192842_Intimation_Prov_Fig_01012027_DS.pdf"
+  },
+  {
+   "symbol": "IXIGO",
+   "company": "Le Travenues Technology Limited",
+   "category": "Action(s) taken or orders passed",
+   "subject": "Le Travenues Technology Limited has informed the Exchange about Adjudication Order under Section 73(9) of the CGST/KGST Act, 2017 read with Section 20 of the IGST Act, 2017",
+   "announced_at": "2027-01-01T19:29:22",
+   "attachment": "https://nsearchives.nseindia.in/corporate/IXIGO_01012027192854_Disclosure_Reg30_GST_Order_01012027.pdf"
+  },
+  {
+   "symbol": "TORNTPHARM",
+   "company": "Torrent Pharmaceuticals Limited",
+   "category": "General Updates",
+   "subject": "Torrent Pharmaceuticals Limited has informed the Exchange about General Updates",
+   "announced_at": "2027-01-01T19:28:09",
+   "attachment": "https://nsearchives.nseindia.in/corporate/TORNTPHARM_01012027192800_SE_intimation_01012027.pdf"
+  },
+  {
+   "symbol": "RITES",
+   "company": "RITES Limited",
+   "category": "Bagging/Receiving of orders/contracts",
+   "subject": "RITES Limited has informed the Exchange about major order secured from Reserve Bank of India",
+   "announced_at": "2027-01-01T19:26:39",
+   "attachment": "https://nsearchives.nseindia.in/corporate/RITES_01012027192621_Intimation.pdf"
+  },
+  {
+   "symbol": "BCG",
+   "company": "Brightcom Group Limited",
+   "category": "Trading Window",
+   "subject": "Brightcom Group Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "announced_at": "2027-01-01T19:24:00",
+   "attachment": "https://nsearchives.nseindia.in/corporate/BCG_01012027192338_BCG_Trading_Window_Closure_01_Jan_2027_1_.pdf"
+  },
+  {
+   "symbol": "BANKBARODA",
+   "company": "Bank of Baroda",
+   "category": "Change in Management",
+   "subject": "Bank Of Baroda has informed the Exchange about change in Management",
+   "announced_at": "2027-01-01T19:23:58",
+   "attachment": "https://nsearchives.nseindia.in/corporate/BANKBARODA_01012027192338_SECHANGE.pdf"
+  },
+  {
+   "symbol": "TFL",
+   "company": "Transwarranty Finance Limited",
+   "category": "Outcome of Board Meeting",
+   "subject": "Board Meeting Outcome for issuance of Unlisted Non-Convertible Debentures on a Private Placement basis",
+   "announced_at": "2027-01-01T19:22:35",
+   "attachment": "https://nsearchives.nseindia.in/corporate/TFL_01012027191600_BMOutcome.pdf"
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "company": "Adani Ports and Special Economic Zone Limited",
+   "category": "Monthly Business Updates",
+   "subject": "Adani Ports and Special Economic Zone Limited has informed the Exchange regarding Monthly Business Updates for the month of December 2026",
+   "announced_at": "2027-01-01T19:22:30",
+   "attachment": "https://nsearchives.nseindia.in/corporate/rkbhagia_01012027192221_SEINTIMATION.pdf"
+  },
+  {
+   "symbol": "DCAL",
+   "company": "Dishman Carbogen Amcis Limited",
+   "category": "Change in Management",
+   "subject": "Dishman Carbogen Amcis Limited has informed the Exchange about change in Management",
+   "announced_at": "2027-01-01T19:21:21",
+   "attachment": "https://nsearchives.nseindia.in/corporate/DCAL_01012027191147_AppointmentofGlobalCOOStephan01012027.pdf"
+  },
+  {
+   "symbol": "NLCINDIA",
+   "company": "NLC India Limited",
+   "category": "General Updates",
+   "subject": "NLC India Limited has informed the Exchange about Environmental, Social and Governance (ESG) Rating",
+   "announced_at": "2027-01-01T19:20:41",
+   "attachment": "https://nsearchives.nseindia.in/corporate/NLCINDIA_01012027191943_NSE_ESG_Rating_Signed.pdf"
+  },
+  {
+   "symbol": "GERMAN",
+   "company": "German Green Steel and Power Limited",
+   "category": "Resignation of Director/KMP/SMP",
+   "subject": "German Green Steel and Power Limited has informed the Exchange about Resignation of Director/KMP/SMP",
+   "announced_at": "2027-01-01T19:17:09",
+   "attachment": "https://nsearchives.nseindia.in/corporate/GERMAN_ROID_106698_KMP_Doc.zip"
+  },
+  {
+   "symbol": "GERMAN",
+   "company": "German Green Steel and Power Limited",
+   "category": "Updates",
+   "subject": "German Green Steel and Power Limited has informed the Exchange regarding 'Intimation of Resignation of Chief Financial Officer (Key Managerial Personnel)'.",
+   "announced_at": "2027-01-01T19:15:20",
+   "attachment": "https://nsearchives.nseindia.in/corporate/GERMAN2025_01012027191509_Reg30_SE.pdf"
+  },
+  {
+   "symbol": "FEDERALBNK",
+   "company": "The Federal Bank  Limited",
+   "category": "General Updates",
+   "subject": "The Federal Bank  Limited has informed the Exchange about Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "announced_at": "2027-01-01T19:11:46",
+   "attachment": "https://nsearchives.nseindia.in/corporate/FEDERALBNK_01012027190832_FBL_GST_order_010127_Final_S.pdf"
+  },
+  {
+   "symbol": "HFCL",
+   "company": "HFCL Limited",
+   "category": "Updates",
+   "subject": "HFCL Limited has informed the Exchange regarding ' Intimation regarding change in the name of Registrar and Share Transfer Agent'.",
+   "announced_at": "2027-01-01T19:08:29",
+   "attachment": "https://nsearchives.nseindia.in/corporate/AHMED_01012027190736_HFCL_STX_RTA_CoN_01012027.pdf"
+  },
+  {
+   "symbol": "GANECOS",
+   "company": "Ganesha Ecosphere Limited",
+   "category": "Credit Rating",
+   "subject": "Ganesha Ecosphere Limited has informed the Exchange about Credit Rating",
+   "announced_at": "2027-01-01T19:06:37",
+   "attachment": "https://nsearchives.nseindia.in/corporate/GANECOS_01012027190513_intimation_s.pdf"
+  },
+  {
+   "symbol": "MTEDUCARE",
+   "company": "MT Educare Limited",
+   "category": "Updates",
+   "subject": "MT Educare Limited has informed the Exchange regarding 'Regulation 30  Disclosure defaults on repayment of Principal Amount and Interest-30112026'.",
+   "announced_at": "2027-01-01T19:04:26",
+   "attachment": "https://nsearchives.nseindia.in/corporate/MTEDUCARE_01012027190355_LHDEFAULTDISCLOSURE31122026.pdf"
+  },
+  {
+   "symbol": "ETERNAL",
+   "company": "ETERNAL LIMITED",
+   "category": "ESOP/ESOS/ESPS",
+   "subject": "Eternal Limited has informed the exchange regarding grant of stock options pursuant to approval of nomination and remuneration committee.",
+   "announced_at": "2027-01-01T19:01:10",
+   "attachment": "https://nsearchives.nseindia.in/corporate/ZOMATO_01012027185810_EternalESOPGrantssigned.pdf"
+  },
+  {
+   "symbol": "NLCINDIA",
+   "company": "NLC India Limited",
+   "category": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
+   "subject": "NLC India Limited has informed the Exchange about Certificate under SEBI (Depositories and Participants) Regulations, 2018",
+   "announced_at": "2027-01-01T18:58:53",
+   "attachment": "https://nsearchives.nseindia.in/corporate/NLCINDIA_01012027185827_Reg74_5_ofDPReg2018Q3_2026_27_Signed.pdf"
+  },
+  {
+   "symbol": "MTEDUCARE",
+   "company": "MT Educare Limited",
+   "category": "Trading Window",
+   "subject": "MT Educare Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "announced_at": "2027-01-01T18:58:42",
+   "attachment": "https://nsearchives.nseindia.in/corporate/MTEDUCARE_01012027185830_LHLSEWINDOWCLOSURE31122026.pdf"
+  },
+  {
+   "symbol": "BALAJITELE",
+   "company": "Balaji Telefilms Limited",
+   "category": "Spurt in Volume",
+   "subject": "Significant increase in volume has been observed in Balaji Telefilms Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the company is awaited.",
+   "announced_at": "2027-01-01T18:49:06",
+   "attachment": "-"
+  },
+  {
+   "symbol": "DLINKINDIA",
+   "company": "D-Link (India) Limited",
+   "category": "Spurt in Volume",
+   "subject": "Significant increase in volume has been observed in D-Link (India) Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the company is awaited.",
+   "announced_at": "2027-01-01T18:48:58",
+   "attachment": "-"
+  },
+  {
+   "symbol": "GNA",
+   "company": "GNA Axles Limited",
+   "category": "Spurt in Volume",
+   "subject": "Significant increase in volume has been observed in GNA Axles Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the company is awaited.",
+   "announced_at": "2027-01-01T18:48:50",
+   "attachment": "-"
+  },
+  {
+   "symbol": "JBMA",
+   "company": "JBM Auto Limited",
+   "category": "Spurt in Volume",
+   "subject": "Significant increase in volume has been observed in JBM Auto Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the company is awaited.",
+   "announced_at": "2027-01-01T18:48:43",
+   "attachment": "-"
+  },
+  {
+   "symbol": "KPEL",
+   "company": "K.P. Energy Limited",
+   "category": "Spurt in Volume",
+   "subject": "Significant increase in volume has been observed in K.P. Energy Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the company is awaited.",
+   "announced_at": "2027-01-01T18:48:35",
+   "attachment": "-"
+  },
+  {
+   "symbol": "HEGAM",
+   "company": "HEG Advanced Materials Limited",
+   "category": "Shareholders meeting",
+   "subject": "HEG Advanced Materials Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
+   "announced_at": "2027-01-01T18:48:30",
+   "attachment": "https://nsearchives.nseindia.in/corporate/HEGAM_01012027184646_STEX_VR_PB01012027.pdf"
+  },
+  {
+   "symbol": "STARCEMENT",
+   "company": "Star Cement Limited",
+   "category": "Spurt in Volume",
+   "subject": "Significant increase in volume has been observed in Star Cement Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the company is awaited.",
+   "announced_at": "2027-01-01T18:48:22",
+   "attachment": "-"
+  },
+  {
+   "symbol": "MHRIL",
+   "company": "Mahindra Holidays & Resorts India Limited",
+   "category": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+   "subject": "Mahindra Holidays & Resorts India Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+   "announced_at": "2027-01-01T18:48:17",
+   "attachment": "https://nsearchives.nseindia.in/corporate/MHRIL_01012027184748_SEFiling.pdf"
+  },
+  {
+   "symbol": "VAIBHAVGBL",
+   "company": "Vaibhav Global Limited",
+   "category": "Spurt in Volume",
+   "subject": "Significant increase in volume has been observed in Vaibhav Global Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the company is awaited.",
+   "announced_at": "2027-01-01T18:48:09",
+   "attachment": "-"
+  },
+  {
+   "symbol": "VMART",
+   "company": "V-Mart Retail Limited",
+   "category": "Updates",
+   "subject": "V-Mart Retail Limited has informed the Exchange regarding 'Business Update at the end of Quarter 3 of Financial Year 2026-27 (Q3FY27)  '.",
+   "announced_at": "2027-01-01T18:47:51",
+   "attachment": "https://nsearchives.nseindia.in/corporate/VMART_01012027184614_BusinessUpdateQ3FY27.pdf"
+  },
+  {
+   "symbol": "SHUKRAMED",
+   "company": "Shukra Medtech Limited",
+   "category": "Press Release",
+   "subject": "Shukra Medtech Limited has informed the Exchange regarding a press release dated January 01, 2027, titled \"Shukra Medtech Limited Shareholders approved preferential issue of warrants aggregating up to Rs 526.50 crore\".",
+   "announced_at": "2027-01-01T18:45:26",
+   "attachment": "https://nsearchives.nseindia.in/corporate/SHUKRA_01012027184516_Media_Release_Shukra_010127.pdf"
+  },
+  {
+   "symbol": "RHL",
+   "company": "Robust Hotels Limited",
+   "category": "Reply to Clarification- Financial results",
+   "subject": "The Exchange had sought clarification from Robust Hotels Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following:   The response of the Company is enclosed.",
+   "announced_at": "2027-01-01T18:39:50",
+   "attachment": "https://nsearchives.nseindia.in/corporate/ROBUSTHOTELS_15122026124443_NSEqueryclarification14022026signed.pdf"
+  },
+  {
+   "symbol": "CEINSYS",
+   "company": "Ceinsys Tech Limited",
+   "category": "Press Release",
+   "subject": "Ceinsys Tech Limited has informed the Exchange regarding a press release dated January 01, 2027, titled \"Press Release- Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015\".",
+   "announced_at": "2027-01-01T18:37:35",
+   "attachment": "https://nsearchives.nseindia.in/corporate/CEINSYSTECH_01012027183424_SEIntimationofCMMIAppraisal.pdf"
+  },
+  {
+   "symbol": "SAMMAANCAP",
+   "company": "Sammaan Capital Limited",
+   "category": "Updates",
+   "subject": "Sammaan Capital Limited has informed the Exchange regarding timely payment of interest amount in respect of the Secured Redeemable Non-Convertible Debentures issued by our Company, through Public Issue, and listed on the Stock Exchanges.",
+   "announced_at": "2027-01-01T18:37:14",
+   "attachment": "https://nsearchives.nseindia.in/corporate/IHFL_01012027183356_SCL_Retail_Intimation_57_01012027_NA2.pdf"
+  },
+  {
+   "symbol": "VASWANI",
+   "company": "Vaswani Industries Limited",
+   "category": "General Updates",
+   "subject": "Listing Approval from BSE Limited and National Stock Exchange of India Limited",
+   "announced_at": "2027-01-01T18:34:37",
+   "attachment": "https://nsearchives.nseindia.in/corporate/VASWANI_01012027183423_VIL_intimation_1.pdf"
+  },
+  {
+   "symbol": "ASALCBR",
+   "company": "Associated Alcohols & Breweries Ltd.",
+   "category": "Appointment",
+   "subject": "Associated Alcohols & Breweries Ltd. has informed the Exchange regarding Appointment of Mr Tushar Bhandari as Executive Director of the company w.e.f. January 05, 2027.",
+   "announced_at": "2027-01-01T18:31:57",
+   "attachment": "https://nsearchives.nseindia.in/corporate/ASALCBR_01012027183053_Intimation_Reappointment_of_WTD_1__1_.pdf"
+  },
+  {
+   "symbol": "NLCINDIA",
+   "company": "NLC India Limited",
+   "category": "General Updates",
+   "subject": "NLC India Limited has informed the Exchange about General Updates",
+   "announced_at": "2027-01-01T18:30:32",
+   "attachment": "https://nsearchives.nseindia.in/corporate/NLCINDIA_01012027182949_SE_Intimation_NIRL_Signed.pdf"
+  },
+  {
+   "symbol": "ACUTAAS",
+   "company": "Acutaas Chemicals Limited",
+   "category": "Updates",
+   "subject": "Acutaas Chemicals Limited has informed the Exchange regarding 'Intimation of Change of name of Wholly Owned Subsidiary Company'.",
+   "announced_at": "2027-01-01T18:28:33",
+   "attachment": "https://nsearchives.nseindia.in/corporate/AMIORG_01012027182811_NameChangeIntimationswSigned.pdf"
+  },
+  {
+   "symbol": "SBC",
+   "company": "SBC Exports Limited",
+   "category": "Price movement",
+   "subject": "Significant movement in price has been observed in SBC Exports Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the company is awaited.",
+   "announced_at": "2027-01-01T18:26:35",
+   "attachment": "-"
+  },
+  {
+   "symbol": "AEROPLANE",
+   "company": "Amir Chand Jagdish Kumar (Exports) Limited",
+   "category": "Price movement",
+   "subject": "Significant movement in price has been observed in Amir Chand Jagdish Kumar (Exports) Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the company is awaited.",
+   "announced_at": "2027-01-01T18:26:16",
+   "attachment": "-"
+  },
+  {
+   "symbol": "ICICILIFE",
+   "company": "ICICI Life Insurance Limited",
+   "category": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "subject": "ICICI Life Insurance Limited has informed the Exchange about Schedule of meet",
+   "announced_at": "2027-01-01T18:23:55",
+   "attachment": "https://nsearchives.nseindia.in/corporate/ICICIPRULI_01012027182258_SE_Earnings_intimation_9M-FY2027.pdf"
+  },
+  {
+   "symbol": "MALUPAPER",
+   "company": "Malu Paper Mills Limited",
+   "category": "Trading Window",
+   "subject": "Malu Paper Mills Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "announced_at": "2027-01-01T18:21:53",
+   "attachment": "https://nsearchives.nseindia.in/corporate/MALUPAPER_01012027182139_Closureoftradingwindow_31122026.pdf"
+  },
+  {
+   "symbol": "CAPTRUST",
+   "company": "Capital Trust Limited",
+   "category": "General Updates",
+   "subject": "Capital Trust Limited has informed the Exchange about General Updates - Intimation of Cyber Fraud Incident in the Company pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015",
+   "announced_at": "2027-01-01T18:18:35",
+   "attachment": "https://nsearchives.nseindia.in/corporate/CAPTRUST_01012027181821_cyber_security_letter.pdf"
+  },
+  {
+   "symbol": "LAXMIDENTL",
+   "company": "Laxmi Dental Limited",
+   "category": "General Updates",
+   "subject": "Laxmi Dental Limited has informed the Exchange about General Updates",
+   "announced_at": "2027-01-01T18:15:31",
+   "attachment": "https://nsearchives.nseindia.in/corporate/LAXMI_01012027181504_Intimation_of_approval_for_listing_and_trading.pdf"
+  },
+  {
+   "symbol": "NTPC",
+   "company": "NTPC Limited",
+   "category": "General Updates",
+   "subject": "NTPC Limited has informed the Exchange regarding the additional charge of Director (Finance), NTPC Ltd. to Director (HR), NTPC Ltd.",
+   "announced_at": "2027-01-01T18:14:51",
+   "attachment": "https://nsearchives.nseindia.in/corporate/NTPC_01012027181210_01012027_Additional_Charge_of_D_F_.pdf"
+  },
+  {
+   "symbol": "SHUKRAMED",
+   "company": "Shukra Medtech Limited",
+   "category": "Shareholders meeting",
+   "subject": "Shukra Medtech Limited has submitted the Exchange a copy Srutinizers report of  Extraordinary General Meeting held on December 31, 2026. Further, the company has informed the Exchange regarding voting results.",
+   "announced_at": "2027-01-01T18:11:17",
+   "attachment": "https://nsearchives.nseindia.in/corporate/SHUKRA_01012027181050_Voting_Result_with_Scrutinizer_Report.pdf"
+  },
+  {
+   "symbol": "SILGO",
+   "company": "Silgo Retail Limited",
+   "category": "Trading Window",
+   "subject": "Silgo Retail Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "announced_at": "2027-01-01T18:11:16",
+   "attachment": "https://nsearchives.nseindia.in/corporate/SILGO_01012027181100_Trading_window_closure_0101.pdf"
+  },
+  {
+   "symbol": "MUNJALSHOW",
+   "company": "Munjal Showa Limited",
+   "category": "General Updates",
+   "subject": "Munjal Showa Limited has informed the Exchange about Change in the Name of the Registrar and Share Transfer Agent of the Company",
+   "announced_at": "2027-01-01T18:10:12",
+   "attachment": "https://nsearchives.nseindia.in/corporate/MUNJALSHOW_01012027180310_Intimation_Change_of_RTA_01012027_sd.pdf"
+  },
+  {
+   "symbol": "SMLMAH",
+   "company": "SML Mahindra Limited",
+   "category": "Updates",
+   "subject": "SML Mahindra Limited has informed the Exchange regarding ' Change Of Name Of Company''s Registrar & Transfer Agent (RTA)'.",
+   "announced_at": "2027-01-01T18:09:07",
+   "attachment": "https://nsearchives.nseindia.in/corporate/SML_01012027180750_088-RTA_Name_Change.pdf"
+  },
+  {
+   "symbol": "BANKINDIA",
+   "company": "Bank of India",
+   "category": "General Updates",
+   "subject": "Bank of India has informed the Exchange about Provisional Business Figures for Q3FY27",
+   "announced_at": "2027-01-01T18:08:44",
+   "attachment": "https://nsearchives.nseindia.in/corporate/BANKINDIA6_01012027180830_ProvisionalQ3FY27.pdf"
+  },
+  {
+   "symbol": "PATELRMART",
+   "company": "Patel Retail Limited",
+   "category": "Press Release",
+   "subject": "Patel Retail Limited has informed the Exchange regarding a press release dated January 01, 2027, titled \"Press Release with respect to opening of Patel s R Mart Store no.55. \".",
+   "announced_at": "2027-01-01T18:02:25",
+   "attachment": "https://nsearchives.nseindia.in/corporate/PATEL_01012027180028_Press_Release.pdf"
+  },
+  {
+   "symbol": "ARSSBL",
+   "company": "Anand Rathi Share and Stock Brokers Limited",
+   "category": "Action(s) taken or orders passed",
+   "subject": "Anand Rathi Share and Stock Brokers Limited has informed the Exchange about Action(s) taken or orders passed by the National Stock Exchange of India Limited.",
+   "announced_at": "2027-01-01T18:02:03",
+   "attachment": "https://nsearchives.nseindia.in/corporate/ARSSBL_2024_01012027175438_Intimation_sd.pdf"
+  },
+  {
+   "symbol": "WELENT",
+   "company": "Welspun Enterprises Limited",
+   "category": "Updates",
+   "subject": "Welspun Enterprises Limited has informed the Exchange regarding update under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+   "announced_at": "2027-01-01T17:55:12",
+   "attachment": "https://nsearchives.nseindia.in/corporate/WELENT_01012027175357_Reg30.pdf"
+  },
+  {
+   "symbol": "BANSALWIRE",
+   "company": "Bansal Wire Industries Limited",
+   "category": "General Updates",
+   "subject": "Bansal Wire Industries Limited has informed the Exchange regarding Stock Exchange Release titled \"Q3 FY27 Sales Volume\"",
+   "announced_at": "2027-01-01T17:52:43",
+   "attachment": "https://nsearchives.nseindia.in/corporate/BANSALWIRE_01012027175211_Sales_Volume_Q3FY27.pdf"
+  },
+  {
+   "symbol": "REMSONSIND",
+   "company": "Remsons Industries Limited",
+   "category": "Appointment",
+   "subject": "Remsons Industries Limited has informed the Exchange regarding Appointment of Mrs Shivani Kejriwal as Executive Director of the company w.e.f. October 16, 2026.",
+   "announced_at": "2027-01-01T17:50:28",
+   "attachment": "https://nsearchives.nseindia.in/corporate/REMSONSIND_01012027175020_CIM.pdf"
+  },
+  {
+   "symbol": "EMMVEE",
+   "company": "Emmvee Photovoltaic Power Limited",
+   "category": "General Updates",
+   "subject": "Emmvee Photovoltaic Power Limited has informed the Exchange about Favourable Order Received from Karnataka State GST Department.",
+   "announced_at": "2027-01-01T17:49:39",
+   "attachment": "https://nsearchives.nseindia.in/corporate/EMMVEE_01012027173836_Regulation_30_STK_Update_01012027.pdf"
+  },
+  {
+   "symbol": "ASALCBR",
+   "company": "Associated Alcohols & Breweries Ltd.",
+   "category": "Shareholders meeting",
+   "subject": "Associated Alcohols & Breweries Ltd. has informed the Exchange regarding outcome of Postal Ballot",
+   "announced_at": "2027-01-01T17:47:39",
+   "attachment": "https://nsearchives.nseindia.in/corporate/ASALCBR_01012027174628_SE_Intimation_Outcome_of_postal_ballot_01012027.pdf"
+  },
+  {
+   "symbol": "CONCOR",
+   "company": "Container Corporation of India Limited",
+   "category": "General Updates",
+   "subject": "Container Corporation Of India Limited has informed the Exchange about General Updates",
+   "announced_at": "2027-01-01T17:45:41",
+   "attachment": "https://nsearchives.nseindia.in/corporate/CONCOR_01012027174413_CONCOR_SE_01012027S.pdf"
+  },
+  {
+   "symbol": "PVP",
+   "company": "PVP Ventures Limited",
+   "category": "Updates",
+   "subject": "PVP Ventures Limited has informed the Exchange regarding 'Certificate under Regulation 57(1) of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015   Status of payment of interest due on 31st December, 2026on Non-Convertible Debentures'.",
+   "announced_at": "2027-01-01T17:44:14",
+   "attachment": "https://nsearchives.nseindia.in/corporate/Pvpchennai_01012027174259_Evervie_-_Reg_57_1__Certificate_-_Interest_due_31_Dec_2026_-_Signed.pdf"
+  },
+  {
+   "symbol": "CONSOFINVT",
+   "company": "Consolidated Finvest & Holdings Limited",
+   "category": "Copy of Newspaper Publication",
+   "subject": "Consolidated Finvest & Holdings Limited has informed the Exchange about Copy of Newspaper Publication",
+   "announced_at": "2027-01-01T17:43:29",
+   "attachment": "https://nsearchives.nseindia.in/corporate/CONSOFINVT_01012027174313_PB_Notice_publication.pdf"
+  },
+  {
+   "symbol": "ZOTA",
+   "company": "Zota Health Care LImited",
+   "category": "General Updates",
+   "subject": "ZOTA: Zota Health Care Limited has informed the Exchange about Davaindia Stores Update for Q3FY27",
+   "announced_at": "2027-01-01T17:43:11",
+   "attachment": "https://nsearchives.nseindia.in/corporate/ZOTA_01012027174048_StoreUpdate01012027.pdf"
+  },
+  {
+   "symbol": "BPCL",
+   "company": "Bharat Petroleum Corporation Limited",
+   "category": "Change in Management",
+   "subject": "Bharat Petroleum Corporation Limited has informed the Exchange about change in Management",
+   "announced_at": "2027-01-01T17:39:41",
+   "attachment": "https://nsearchives.nseindia.in/corporate/BPCL_01012027173927_nse.pdf"
+  },
+  {
+   "symbol": "RVNL",
+   "company": "Rail Vikas Nigam Limited",
+   "category": "Bagging/Receiving of orders/contracts",
+   "subject": "Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Letter of Acceptance from Central Railway - Revised",
+   "announced_at": "2027-01-01T17:37:04",
+   "attachment": "https://nsearchives.nseindia.in/corporate/RVNL_01012027173654_Coveringletter01012027signed.pdf"
+  },
+  {
+   "symbol": "GAEL",
+   "company": "Gujarat Ambuja Exports Limited",
+   "category": "Action(s) taken or orders passed",
+   "subject": "Gujarat Ambuja Exports Limited has informed the Exchange about Action(s) taken or orders passed",
+   "announced_at": "2027-01-01T17:36:23",
+   "attachment": "https://nsearchives.nseindia.in/corporate/GAEL_01012027173535_Disclosure_under_Regulation_30.pdf"
+  },
+  {
+   "symbol": "REMSONSIND",
+   "company": "Remsons Industries Limited",
+   "category": "Appointment",
+   "subject": "Remsons Industries Limited has informed the Exchange regarding Appointment of Mrs Shivani Kejriwal as Executive Director of the company w.e.f. October 16, 2026.",
+   "announced_at": "2027-01-01T17:36:15",
+   "attachment": "https://nsearchives.nseindia.in/corporate/REMSONSIND_01012027173357_CHANGRINMANGEMENT.pdf"
+  },
+  {
+   "symbol": "DHARMAJ",
+   "company": "Dharmaj Crop Guard Limited",
+   "category": "Updates",
+   "subject": "Dharmaj Crop Guard Limited has informed the Exchange regarding 'Intimation regarding change in Investor Relations (IR) Agency'.",
+   "announced_at": "2027-01-01T17:35:38",
+   "attachment": "https://nsearchives.nseindia.in/corporate/DHARMAJ_01012027173529_REG_30_IRPR.pdf"
+  },
+  {
+   "symbol": "TVSMOTOR",
+   "company": "TVS Motor Company Limited",
+   "category": "Monthly Business Updates",
+   "subject": "TVS Motor Company Limited has informed the Exchange regarding Monthly Business Updates for the month of December 2026",
+   "announced_at": "2027-01-01T17:34:30",
+   "attachment": "https://nsearchives.nseindia.in/corporate/TVSMOTOR_01012027173313_NSEBSEDecember2026_sd.pdf"
+  },
+  {
+   "symbol": "REMSONSIND",
+   "company": "Remsons Industries Limited",
+   "category": "Shareholders meeting",
+   "subject": "Remsons Industries Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
+   "announced_at": "2027-01-01T17:29:56",
+   "attachment": "https://nsearchives.nseindia.in/corporate/REMSONSIND_01012027172942_44SESK.pdf"
+  },
+  {
+   "symbol": "NAVNETEDUL",
+   "company": "Navneet Education Limited",
+   "category": "General Updates",
+   "subject": "Navneet Education Limited has informed the Exchange about General Updates",
+   "announced_at": "2027-01-01T17:26:23",
+   "attachment": "https://nsearchives.nseindia.in/corporate/Navneet26_01012027172251_IntimationunderReg30ofSEBISchemeofArrangementbetweenILPLNEL.pdf"
+  },
+  {
+   "symbol": "JKPAPER",
+   "company": "JK Paper Limited",
+   "category": "Updates",
+   "subject": "JK Paper Limited has informed the Exchange regarding 'Change in the name of Registrar and Share Transfer Agent (RTA)'.",
+   "announced_at": "2027-01-01T17:23:50",
+   "attachment": "https://nsearchives.nseindia.in/corporate/JKPAPER_01012027172259_Intimation_-_RTA_Name_change.pdf"
+  },
+  {
+   "symbol": "COALINDIA",
+   "company": "Coal India Limited",
+   "category": "General Updates",
+   "subject": "Single Window Mode Agnostic (SWMA) E-auction Data of CIL and Subsidiary Companies for the month of Dec 26 & cumulative for the month of Apr 26-Dec 26 (Provisional) - Revised.",
+   "announced_at": "2027-01-01T17:23:46",
+   "attachment": "https://nsearchives.nseindia.in/corporate/COALINDIA_01012027172312_Revised_SWMA.pdf"
+  }
+ ],
+ "deals_date": "2027-01-01",
+ "deals": [
+  {
+   "deal_type": "bulk",
+   "symbol": "BLUESTONE",
+   "client": "MIH INVESTMENTS ONE B.V.",
+   "side": "SELL",
+   "quantity": 6080438,
+   "price": 760.0,
+   "value_cr": 462.11
+  },
+  {
+   "deal_type": "block",
+   "symbol": "BLUESTONE",
+   "client": "MIH INVESTMENTS ONE B.V.",
+   "side": "SELL",
+   "quantity": 6080438,
+   "price": 760.0,
+   "value_cr": 462.11
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "CUPID",
+   "client": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+   "side": "SELL",
+   "quantity": 11756098,
+   "price": 212.71,
+   "value_cr": 250.06
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "CUPID",
+   "client": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+   "side": "BUY",
+   "quantity": 11485267,
+   "price": 212.01,
+   "value_cr": 243.5
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "CUPID",
+   "client": "IRAGE BROKING SERVICES LLP",
+   "side": "SELL",
+   "quantity": 8153701,
+   "price": 211.03,
+   "value_cr": 172.07
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "CUPID",
+   "client": "IRAGE BROKING SERVICES LLP",
+   "side": "BUY",
+   "quantity": 7955268,
+   "price": 212.67,
+   "value_cr": 169.18
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "CUPID",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "BUY",
+   "quantity": 7567208,
+   "price": 219.83,
+   "value_cr": 166.35
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "CUPID",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "SELL",
+   "quantity": 7021951,
+   "price": 220.71,
+   "value_cr": 154.98
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "PATANJALI",
+   "client": "GRAVITON RESEARCH CAPITAL LLP",
+   "side": "SELL",
+   "quantity": 6023523,
+   "price": 253.85,
+   "value_cr": 152.91
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "PATANJALI",
+   "client": "GRAVITON RESEARCH CAPITAL LLP",
+   "side": "BUY",
+   "quantity": 5990674,
+   "price": 253.9,
+   "value_cr": 152.1
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "STYLEBAAZA",
+   "client": "L7 HITECH PRIVATE LIMITED",
+   "side": "BUY",
+   "quantity": 3017000,
+   "price": 436.96,
+   "value_cr": 131.83
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "SHREEJISPG",
+   "client": "XL ENERGY LIMITED",
+   "side": "BUY",
+   "quantity": 1804906,
+   "price": 662.67,
+   "value_cr": 119.61
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "quantity": 3723253,
+   "price": 212.44,
+   "value_cr": 79.1
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "quantity": 3712723,
+   "price": 212.36,
+   "value_cr": 78.84
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "JSLL",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "quantity": 2543876,
+   "price": 288.28,
+   "value_cr": 73.33
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "JSLL",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "quantity": 2542483,
+   "price": 288.43,
+   "value_cr": 73.33
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "BLUESTONE",
+   "client": "FRANKLIN TEMPLETON MUTUAL FUND",
+   "side": "BUY",
+   "quantity": 921053,
+   "price": 760.0,
+   "value_cr": 70.0
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "JSLL",
+   "client": "QE SECURITIES LLP",
+   "side": "SELL",
+   "quantity": 1935045,
+   "price": 287.23,
+   "value_cr": 55.58
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "BLITZQUANT RESEARCH LLP",
+   "side": "SELL",
+   "quantity": 2619974,
+   "price": 211.1,
+   "value_cr": 55.31
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "BLITZQUANT RESEARCH LLP",
+   "side": "BUY",
+   "quantity": 2619974,
+   "price": 211.01,
+   "value_cr": 55.28
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "JSLL",
+   "client": "QE SECURITIES LLP",
+   "side": "BUY",
+   "quantity": 1843446,
+   "price": 286.24,
+   "value_cr": 52.77
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "QE SECURITIES LLP",
+   "side": "SELL",
+   "quantity": 2472892,
+   "price": 211.07,
+   "value_cr": 52.2
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "BUY",
+   "quantity": 2475661,
+   "price": 210.09,
+   "value_cr": 52.01
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "SELL",
+   "quantity": 2475661,
+   "price": 210.06,
+   "value_cr": 52.0
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "QE SECURITIES LLP",
+   "side": "BUY",
+   "quantity": 2378267,
+   "price": 212.28,
+   "value_cr": 50.49
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "WAAREERTL",
+   "client": "QE SECURITIES LLP",
+   "side": "SELL",
+   "quantity": 749925,
+   "price": 613.84,
+   "value_cr": 46.03
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "WAAREERTL",
+   "client": "QE SECURITIES LLP",
+   "side": "BUY",
+   "quantity": 741246,
+   "price": 613.7,
+   "value_cr": 45.49
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "PAISALO",
+   "client": "MISHIKA MERCHANTS PRIVATE LIMITED",
+   "side": "BUY",
+   "quantity": 6182265,
+   "price": 71.44,
+   "value_cr": 44.17
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "STYLEBAAZA",
+   "client": "XL ENERGY LIMITED",
+   "side": "BUY",
+   "quantity": 1000000,
+   "price": 436.95,
+   "value_cr": 43.7
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "SELL",
+   "quantity": 2081949,
+   "price": 208.32,
+   "value_cr": 43.37
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "BUY",
+   "quantity": 2081949,
+   "price": 208.21,
+   "value_cr": 43.35
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "BUY",
+   "quantity": 1960208,
+   "price": 211.71,
+   "value_cr": 41.5
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+   "side": "BUY",
+   "quantity": 1916784,
+   "price": 214.66,
+   "value_cr": 41.15
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+   "side": "SELL",
+   "quantity": 1916784,
+   "price": 210.95,
+   "value_cr": 40.43
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "SELL",
+   "quantity": 1901445,
+   "price": 211.61,
+   "value_cr": 40.24
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "BAJEL",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "quantity": 2819993,
+   "price": 141.13,
+   "value_cr": 39.8
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "BAJEL",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "quantity": 2819993,
+   "price": 140.97,
+   "value_cr": 39.75
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "BAJEL",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "SELL",
+   "quantity": 2767174,
+   "price": 141.44,
+   "value_cr": 39.14
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "BAJEL",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "BUY",
+   "quantity": 2767174,
+   "price": 141.42,
+   "value_cr": 39.13
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "PAISALO",
+   "client": "ACHINTYA SECURITIES LIMITED",
+   "side": "BUY",
+   "quantity": 5474699,
+   "price": 71.42,
+   "value_cr": 39.1
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "PAISALO",
+   "client": "ACHINTYA SECURITIES LIMITED",
+   "side": "SELL",
+   "quantity": 5474699,
+   "price": 71.41,
+   "value_cr": 39.09
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "PAISALO",
+   "client": "MISHIKA MERCHANTS PRIVATE LIMITED",
+   "side": "SELL",
+   "quantity": 4682265,
+   "price": 71.45,
+   "value_cr": 33.45
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "ALPHAGREP SECURITIES PRIVATE LIMITED",
+   "side": "SELL",
+   "quantity": 1597839,
+   "price": 208.01,
+   "value_cr": 33.24
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "ALPHAGREP SECURITIES PRIVATE LIMITED",
+   "side": "BUY",
+   "quantity": 1597839,
+   "price": 207.92,
+   "value_cr": 33.22
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "WAAREERTL",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "quantity": 534689,
+   "price": 614.25,
+   "value_cr": 32.84
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "WAAREERTL",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "quantity": 534689,
+   "price": 614.28,
+   "value_cr": 32.84
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "AONESTEELS",
+   "client": "HDFC MUTUAL FUND",
+   "side": "BUY",
+   "quantity": 1000000,
+   "price": 322.45,
+   "value_cr": 32.24
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "SELL",
+   "quantity": 1503463,
+   "price": 210.62,
+   "value_cr": 31.67
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "UJINPHARMA",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "BUY",
+   "quantity": 1503463,
+   "price": 210.5,
+   "value_cr": 31.65
+  },
+  {
+   "deal_type": "bulk",
+   "symbol": "BAJEL",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "SELL",
+   "quantity": 2117225,
+   "price": 140.88,
+   "value_cr": 29.83
+  }
+ ],
+ "stock_url": "https://nse-scan-private.pages.dev/stock.html",
+ "forming": [
+  {
+   "s": "TCS",
+   "n": "TATA CONSULTANCY SERV LT",
+   "d": -0.51,
+   "t": 737.5,
+   "p": [
+    [
+     "Double top",
+     "bearish"
+    ]
+   ]
+  },
+  {
+   "s": "MARUTI",
+   "n": "MARUTI SUZUKI INDIA LTD.",
+   "d": 0.95,
+   "t": 735.2,
+   "p": [
+    [
+     "Double top",
+     "bearish"
+    ]
+   ]
+  },
+  {
+   "s": "LT",
+   "n": "LARSEN & TOUBRO LTD.",
+   "d": -0.15,
+   "t": 576.4,
+   "p": [
+    [
+     "Double top",
+     "bearish"
+    ]
+   ]
+  },
+  {
+   "s": "TITAN",
+   "n": "TITAN COMPANY LIMITED",
+   "d": 0.61,
+   "t": 421.3,
+   "p": [
+    [
+     "Symmetrical triangle",
+     "neutral"
+    ]
+   ]
+  },
+  {
+   "s": "TECHM",
+   "n": "TECH MAHINDRA LIMITED",
+   "d": -0.38,
+   "t": 365.9,
+   "p": [
+    [
+     "Double top",
+     "bearish"
+    ]
+   ]
+  },
+  {
+   "s": "DRREDDY",
+   "n": "DR. REDDY S LABORATORIES",
+   "d": -0.08,
+   "t": 299.7,
+   "p": [
+    [
+     "Double top",
+     "bearish"
+    ]
+   ]
+  },
+  {
+   "s": "HEROMOTOCO",
+   "n": "HERO MOTOCORP LIMITED",
+   "d": -1.31,
+   "t": 292.2,
+   "p": [
+    [
+     "Ascending triangle",
+     "bullish"
+    ]
+   ]
+  },
+  {
+   "s": "LIQUIDCASE",
+   "n": "ZERODHAAMC - LIQUIDCASE",
+   "d": 0.05,
+   "t": 275.4,
+   "p": [
+    [
+     "Volatility squeeze",
+     "neutral"
+    ]
+   ]
+  },
+  {
+   "s": "CIPLA",
+   "n": "CIPLA LTD",
+   "d": -1.74,
+   "t": 260.1,
+   "p": [
+    [
+     "Double top",
+     "bearish"
+    ]
+   ]
+  },
+  {
+   "s": "APOLLO",
+   "n": "APOLLO MICRO SYSTEMS LTD",
+   "d": -1.3,
+   "t": 236.5,
+   "p": [
+    [
+     "Double top",
+     "bearish"
+    ]
+   ]
+  },
+  {
+   "s": "MOTHERSON",
+   "n": "SAMVRDHNA MTHRSN INTL LTD",
+   "d": -0.71,
+   "t": 230.2,
+   "p": [
+    [
+     "Double top",
+     "bearish"
+    ]
+   ]
+  },
+  {
+   "s": "JWL",
+   "n": "JUPITER WAGONS LIMITED",
+   "d": 1.76,
+   "t": 228.3,
+   "p": [
+    [
+     "Symmetrical triangle",
+     "neutral"
+    ]
+   ]
+  },
+  {
+   "s": "PFC",
+   "n": "POWER FIN CORP LTD.",
+   "d": 0.62,
+   "t": 221.1,
+   "p": [
+    [
+     "Double bottom",
+     "bullish"
+    ]
+   ]
+  },
+  {
+   "s": "FEDERALBNK",
+   "n": "FEDERAL BANK LTD",
+   "d": -0.6,
+   "t": 217.9,
+   "p": [
+    [
+     "Double top",
+     "bearish"
+    ]
+   ]
+  },
+  {
+   "s": "WOCKPHARMA",
+   "n": "WOCKHARDT LIMITED",
+   "d": -0.98,
+   "t": 211.1,
+   "p": [
+    [
+     "Double top",
+     "bearish"
+    ]
+   ]
+  },
+  {
+   "s": "SYRMA",
+   "n": "SYRMA SGS TECHNOLOGY LTD",
+   "d": -2.2,
+   "t": 209.5,
+   "p": [
+    [
+     "Double bottom",
+     "bullish"
+    ]
+   ]
+  },
+  {
+   "s": "HINDZINC",
+   "n": "HINDUSTAN ZINC LIMITED",
+   "d": -0.09,
+   "t": 194.7,
+   "p": [
+    [
+     "Double bottom",
+     "bullish"
+    ]
+   ]
+  },
+  {
+   "s": "JSWSTEEL",
+   "n": "JSW STEEL LIMITED",
+   "d": -0.8,
+   "t": 191.5,
+   "p": [
+    [
+     "Double top",
+     "bearish"
+    ]
+   ]
+  },
+  {
+   "s": "BAJAJFINSV",
+   "n": "BAJAJ FINSERV LTD.",
+   "d": -0.98,
+   "t": 189.9,
+   "p": [
+    [
+     "Double bottom",
+     "bullish"
+    ]
+   ]
+  },
+  {
+   "s": "ONGC",
+   "n": "OIL AND NATURAL GAS CORP.",
+   "d": -0.31,
+   "t": 188.6,
+   "p": [
+    [
+     "Double bottom",
+     "bullish"
+    ]
+   ]
+  },
+  {
+   "s": "SCI",
+   "n": "SHIPPING CORP OF INDIA LT",
+   "d": 0.0,
+   "t": 187.6,
+   "p": [
+    [
+     "Double bottom",
+     "bullish"
+    ]
+   ]
+  },
+  {
+   "s": "RADICO",
+   "n": "RADICO KHAITAN LTD",
+   "d": -0.92,
+   "t": 178.8,
+   "p": [
+    [
+     "Double top",
+     "bearish"
+    ]
+   ]
+  },
+  {
+   "s": "HYUNDAI",
+   "n": "HYUNDAI MOTOR INDIA LTD",
+   "d": 0.12,
+   "t": 176.2,
+   "p": [
+    [
+     "Double top",
+     "bearish"
+    ]
+   ]
+  },
+  {
+   "s": "CUB",
+   "n": "CITY UNION BANK LTD",
+   "d": 0.36,
+   "t": 162.5,
+   "p": [
+    [
+     "Ascending triangle",
+     "bullish"
+    ]
+   ]
+  },
+  {
+   "s": "ZYDUSLIFE",
+   "n": "ZYDUS LIFESCIENCES LTD",
+   "d": 0.54,
+   "t": 160.5,
+   "p": [
+    [
+     "Double top",
+     "bearish"
+    ]
+   ]
+  }
+ ]
+}
